@@ -1,0 +1,89 @@
+{
+  "title": "لوحة الإدارة",
+  "tabs": {
+    "certificates": "الشهادات",
+    "users": "المستخدمون",
+    "applications": "الطلبات"
+  },
+  "certificates": {
+    "title": "إدارة الشهادات",
+    "stats": {
+      "total": "إجمالي الشهادات",
+      "valid": "سارية",
+      "expired": "منتهية",
+      "suspended": "موقوفة"
+    },
+    "search": "البحث في الشهادات...",
+    "newCert": "شهادة جديدة",
+    "dialog": {
+      "title": "إصدار شهادة جديدة",
+      "certId": "رقم الشهادة",
+      "generate": "توليد",
+      "companyName": "اسم الشركة",
+      "siteName": "اسم الموقع",
+      "location": "الموقع",
+      "issueDate": "تاريخ الإصدار",
+      "expiryDate": "تاريخ الانتهاء",
+      "certBody": "جهة الاعتماد",
+      "scope": "نطاق الاعتماد",
+      "verificationMsg": "بيان التحقق",
+      "companyUserId": "الشركة (معرّف المستخدم)",
+      "submit": "إصدار الشهادة",
+      "cancel": "إلغاء"
+    },
+    "table": {
+      "certId": "رقم الشهادة",
+      "company": "الشركة",
+      "site": "الموقع",
+      "status": "الحالة",
+      "issued": "تاريخ الإصدار",
+      "expiry": "تاريخ الانتهاء",
+      "actions": "الإجراءات"
+    },
+    "statusUpdate": "تحديث الحالة",
+    "noResults": "لا توجد شهادات"
+  },
+  "users": {
+    "title": "إدارة المستخدمين",
+    "search": "البحث عن مستخدمين...",
+    "table": {
+      "email": "البريد الإلكتروني",
+      "company": "الشركة",
+      "role": "الدور",
+      "accountType": "نوع الحساب",
+      "joined": "تاريخ الانضمام",
+      "actions": "الإجراءات"
+    },
+    "promoteAdmin": "ترقية إلى مسؤول",
+    "revokeAdmin": "سحب صلاحية الإدارة",
+    "noResults": "لا يوجد مستخدمون"
+  },
+  "applications": {
+    "title": "إدارة الطلبات",
+    "search": "البحث في الطلبات...",
+    "filterStage": "تصفية حسب المرحلة",
+    "allStages": "جميع المراحل",
+    "table": {
+      "appNumber": "رقم الطلب",
+      "company": "الشركة",
+      "contact": "جهة الاتصال",
+      "stage": "المرحلة",
+      "submitted": "تاريخ التقديم",
+      "actions": "الإجراءات"
+    },
+    "advanceStage": "تقديم المرحلة",
+    "stageNotes": "ملاحظات المرحلة",
+    "stageNotesPlaceholder": "أضف ملاحظات لهذا الانتقال في المرحلة...",
+    "updateStage": "تحديث المرحلة",
+    "noResults": "لا توجد طلبات",
+    "stages": {
+      "submitted": "مُقدَّم",
+      "under_review": "قيد المراجعة",
+      "assessment_scheduled": "مُجدوَل للتقييم",
+      "assessment_done": "اكتمل التقييم",
+      "approved": "مُعتمَد",
+      "certificate_issued": "صدرت الشهادة",
+      "rejected": "مرفوض"
+    }
+  }
+}

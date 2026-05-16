@@ -1,0 +1,27 @@
+{
+  "tag": "Digital Verification",
+  "title": "Verify Certificate Authenticity",
+  "desc": "Enter the certificate number or scan the QR code to instantly verify its authenticity and status",
+  "placeholder": "Certificate number (e.g. HPDC-ESG-2024-001)",
+  "btn": "Verify",
+  "loading": "Verifying certificate...",
+  "official": "This certificate is officially accredited and documented by HPDC.",
+  "notFound": {
+    "title": "Certificate Not Found",
+    "desc": "We could not find certificate number",
+    "hint": "Please check the number or contact us."
+  },
+  "details": {
+    "company": "Organization Details",
+    "validity": "Validity Details",
+    "scope": "Certificate Scope"
+  },
+  "field": {
+    "company": "Company Name",
+    "site": "Site",
+    "address": "Address",
+    "issued": "Issue Date",
+    "expiry": "Expiry Date",
+    "accreditor": "Accreditation Body"
+  }
+}

@@ -1,0 +1,433 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: hsl(0 0% 98%);
+  --foreground: hsl(147 56% 15%);
+
+  --border: hsl(147 20% 90%);
+  --input: hsl(147 20% 85%);
+  --ring: hsl(147 56% 23%);
+
+  --card: hsl(0 0% 100%);
+  --card-foreground: hsl(147 56% 15%);
+
+  --popover: hsl(0 0% 100%);
+  --popover-foreground: hsl(147 56% 15%);
+
+  /* Deep Green #1a5c38 */
+  --primary: hsl(147 56% 23%);
+  --primary-foreground: hsl(0 0% 100%);
+
+  /* Gold/Amber #c5a028 */
+  --secondary: hsl(46 66% 46%);
+  --secondary-foreground: hsl(147 56% 23%);
+
+  --muted: hsl(147 20% 96%);
+  --muted-foreground: hsl(147 20% 40%);
+
+  --accent: hsl(46 66% 46%);
+  --accent-foreground: hsl(0 0% 100%);
+
+  --destructive: hsl(0 84% 60%);
+  --destructive-foreground: hsl(0 0% 100%);
+
+  --chart-1: hsl(147 56% 23%);
+  --chart-2: hsl(46 66% 46%);
+  --chart-3: hsl(200 66% 46%);
+  --chart-4: hsl(300 66% 46%);
+  --chart-5: hsl(0 66% 46%);
+
+  --radius: 0.5rem;
+
+  --sidebar: hsl(0 0% 100%);
+  --sidebar-foreground: hsl(147 56% 15%);
+  --sidebar-border: hsl(147 20% 90%);
+  --sidebar-primary: hsl(147 56% 23%);
+  --sidebar-primary-foreground: hsl(0 0% 100%);
+  --sidebar-accent: hsl(147 20% 96%);
+  --sidebar-accent-foreground: hsl(147 56% 23%);
+  --sidebar-ring: hsl(147 56% 23%);
+}
+
+.dark {
+  --background: hsl(147 56% 5%);
+  --foreground: hsl(0 0% 98%);
+
+  --border: hsl(147 56% 15%);
+  --input: hsl(147 56% 20%);
+  --ring: hsl(147 56% 40%);
+
+  --card: hsl(147 56% 8%);
+  --card-foreground: hsl(0 0% 98%);
+
+  --popover: hsl(147 56% 8%);
+  --popover-foreground: hsl(0 0% 98%);
+
+  --primary: hsl(147 56% 40%);
+  --primary-foreground: hsl(0 0% 100%);
+
+  --secondary: hsl(46 66% 55%);
+  --secondary-foreground: hsl(0 0% 100%);
+
+  --muted: hsl(147 56% 15%);
+  --muted-foreground: hsl(147 20% 70%);
+
+  --accent: hsl(46 66% 55%);
+  --accent-foreground: hsl(0 0% 100%);
+
+  --destructive: hsl(0 62% 30%);
+  --destructive-foreground: hsl(0 0% 100%);
+
+  --chart-1: hsl(147 56% 40%);
+  --chart-2: hsl(46 66% 55%);
+  --chart-3: hsl(200 66% 55%);
+  --chart-4: hsl(300 66% 55%);
+  --chart-5: hsl(0 66% 55%);
+
+  --sidebar: hsl(147 56% 8%);
+  --sidebar-foreground: hsl(0 0% 98%);
+  --sidebar-border: hsl(147 56% 15%);
+  --sidebar-primary: hsl(147 56% 23%);
+  --sidebar-primary-foreground: hsl(0 0% 100%);
+  --sidebar-accent: hsl(147 56% 15%);
+  --sidebar-accent-foreground: hsl(0 0% 98%);
+  --sidebar-ring: hsl(147 56% 23%);
+}
+
+@theme inline {
+  --font-sans: var(--font-cairo), var(--font-tajawal), system-ui, sans-serif;
+  --font-arabic: var(--font-cairo), var(--font-tajawal), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    background: var(--background);
+    color: var(--foreground);
+  }
+
+  html[dir="rtl"] body {
+    font-family: var(--font-cairo), var(--font-tajawal), "Arial", "Tahoma", sans-serif;
+    font-weight: 400;
+    text-align: right;
+    line-height: 1.8;
+  }
+}
+
+/* Font utilities */
+.font-arabic {
+  font-family: var(--font-cairo), var(--font-tajawal), "Arial", "Tahoma", sans-serif;
+  font-weight: 400;
+  text-align: right;
+  line-height: 1.8;
+}
+
+/* Global custom scrollbar styles */
+/* WebKit (Chrome, Edge, Safari) */
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-track {
+  background: var(--muted);
+}
+*::-webkit-scrollbar-thumb {
+  background-color: var(--border);
+  border-radius: 9999px;
+  border: 2px solid var(--muted);
+}
+*::-webkit-scrollbar-thumb:hover {
+  background-color: var(--ring);
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) var(--muted);
+}
+
+/* RTL layout support */
+[dir="rtl"] {
+  --tw-rotate: -180deg;
+}
+
+[dir="rtl"] .rtl\:space-x-reverse > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 1;
+}
+
+[dir="rtl"] .rtl\:divide-x-reverse > :not([hidden]) ~ :not([hidden]) {
+  --tw-divide-x-reverse: 1;
+}
+
+/* Better RTL support for dropdowns and modals */
+[dir="rtl"] .dropdown-content {
+  right: 0;
+  left: auto;
+}
+
+[dir="rtl"] .tooltip {
+  right: 0;
+  left: auto;
+}
+
+/* RTL support for navigation */
+[dir="rtl"] .nav-item {
+  text-align: right;
+}
+
+/* RTL support for forms */
+[dir="rtl"] input,
+[dir="rtl"] textarea,
+[dir="rtl"] select {
+  text-align: right;
+  direction: rtl;
+}
+
+/* RTL support for buttons with icons */
+[dir="rtl"] .btn-with-icon {
+  flex-direction: row-reverse;
+}
+
+/* RTL improvements for dashboard layout */
+[dir="rtl"] .dashboard-card {
+  text-align: right;
+}
+
+[dir="rtl"] .sidebar-navigation {
+  direction: rtl;
+}
+
+/* RTL improvements for mobile navigation */
+[dir="rtl"] .mobile-nav-item {
+  text-align: right;
+  direction: rtl;
+}
+
+/* RTL improvements for responsive design */
+@media (max-width: 768px) {
+  [dir="rtl"] .mobile-sidebar {
+    right: 0;
+    left: auto;
+  }
+}
+
+/* Heading/paragraph RTL spacing */
+[dir="rtl"] h1,
+[dir="rtl"] h2,
+[dir="rtl"] h3,
+[dir="rtl"] h4,
+[dir="rtl"] h5,
+[dir="rtl"] h6 {
+  text-align: right;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+[dir="rtl"] p {
+  text-align: right;
+  line-height: 1.8;
+  margin-bottom: 0.75rem;
+}
+
+/* Better spacing for RTL cards and components */
+[dir="rtl"] .card-header {
+  text-align: right;
+}
+
+[dir="rtl"] .card-title {
+  text-align: right;
+  margin-bottom: 0.5rem;
+}
+
+[dir="rtl"] .card-description {
+  text-align: right;
+  line-height: 1.7;
+}
+
+/* RTL button spacing */
+[dir="rtl"] .btn {
+  direction: rtl;
+}
+
+[dir="rtl"] .btn svg {
+  margin-left: 0.5rem;
+  margin-right: 0;
+}
+
+/* RTL flex improvements */
+[dir="rtl"] .flex-rtl {
+  flex-direction: row-reverse;
+}
+
+/* RTL table improvements */
+[dir="rtl"] table {
+  direction: rtl;
+}
+
+[dir="rtl"] th,
+[dir="rtl"] td {
+  text-align: right;
+}
+
+/* Scroll to Top Button Styles */
+.scroll-to-top-enter {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.scroll-to-top-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 300ms,
+    transform 300ms;
+}
+
+.scroll-to-top-exit {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.scroll-to-top-exit-active {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 300ms,
+    transform 300ms;
+}
+
+/* RTL support for scroll-to-top button */
+[dir="rtl"] .scroll-to-top {
+  left: 2rem;
+  right: auto;
+}
+
+/* ─── Certificate A4 print layout ─── */
+.cert-sheet,
+.annex-sheet {
+  width: 210mm;
+  min-height: 297mm;
+  margin: 0 auto;
+  background: white;
+  font-family: "Times New Roman", "Traditional Arabic", serif;
+  color: hsl(220 9% 13%);
+  position: relative;
+  overflow: hidden;
+}
+
+@media (max-width: 820px) {
+  .cert-sheet,
+  .annex-sheet {
+    width: 100%;
+    min-height: auto;
+  }
+}
+
+.cert-sec-title {
+  font-weight: 700;
+  color: var(--primary);
+  font-size: 9pt;
+}
+
+.cert-body-sm {
+  font-size: 8.5pt;
+  line-height: 1.5;
+  color: hsl(220 9% 23%);
+}
+
+.cert-field-lbl {
+  color: hsl(220 9% 43%);
+  font-size: 7.5pt;
+  font-weight: 600;
+}
+
+.cert-field-val {
+  color: hsl(220 9% 7%);
+  font-size: 8.5pt;
+  font-weight: 500;
+}
+
+.cert-mono-id {
+  font-family: ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+@media print {
+  header,
+  footer,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+
+  html,
+  body {
+    background: white !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .cert-page {
+    padding: 0 !important;
+    background: white !important;
+    min-height: auto !important;
+  }
+
+  .cert-sheet {
+    box-shadow: none !important;
+    margin: 0 auto !important;
+    page-break-after: always;
+  }
+
+  .annex-sheet {
+    box-shadow: none !important;
+    margin: 0 auto !important;
+    page-break-before: always;
+  }
+}

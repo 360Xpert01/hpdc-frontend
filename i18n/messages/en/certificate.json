@@ -1,0 +1,30 @@
+{
+  "noId": "Certificate ID missing",
+  "backVerify": "Back to Verify",
+  "loading": "Loading certificate...",
+  "notFound": "Certificate not found",
+  "notFoundDesc": "The requested certificate could not be found.",
+  "back": "Back",
+  "share": "Share",
+  "print": "Print",
+  "viewFull": "View Full Certificate",
+  "field": {
+    "company": "Company Name",
+    "site": "Site",
+    "location": "Location",
+    "issued": "Issue Date",
+    "expiry": "Expiry Date",
+    "certId": "Certificate ID",
+    "status": "Status",
+    "scope": "Scope of Certification",
+    "verificationMsg": "Verification Statement",
+    "certBody": "Certification Body",
+    "schemeOwner": "Scheme Owner"
+  },
+  "status": {
+    "valid": "Valid",
+    "expired": "Expired",
+    "suspended": "Suspended",
+    "unknown": "Unknown"
+  }
+}

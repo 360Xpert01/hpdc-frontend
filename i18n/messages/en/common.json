@@ -1,0 +1,60 @@
+{
+  "status": {
+    "valid": "Valid",
+    "expired": "Expired",
+    "suspended": "Suspended",
+    "unknown": "Unknown"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "submit": "Submit",
+    "back": "Back",
+    "next": "Next",
+    "close": "Close",
+    "confirm": "Confirm",
+    "search": "Search",
+    "filter": "Filter",
+    "clear": "Clear",
+    "reset": "Reset",
+    "view": "View",
+    "download": "Download",
+    "print": "Print",
+    "share": "Share",
+    "loading": "Loading...",
+    "retry": "Retry"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "network": "Network error. Please check your connection.",
+    "notFound": "The requested resource was not found.",
+    "forbidden": "You do not have permission to access this resource.",
+    "unauthorized": "Please sign in to continue.",
+    "serverError": "A server error occurred. Please try again later."
+  },
+  "pagination": {
+    "prev": "Previous",
+    "next": "Next",
+    "page": "Page",
+    "of": "of",
+    "showing": "Showing",
+    "results": "results"
+  },
+  "brand": {
+    "name": "HPDC",
+    "fullName": "Halal Products Development Company",
+    "tagline": "Official ESG Certification Platform",
+    "vision": "Aligned with Saudi Vision 2030"
+  },
+  "yes": "Yes",
+  "no": "No",
+  "na": "N/A",
+  "all": "All",
+  "none": "None",
+  "notAvailable": "Not available",
+  "notFound": "Page Not Found",
+  "notFoundDesc": "The page you are looking for does not exist or has been moved.",
+  "backHome": "Back to Home"
+}

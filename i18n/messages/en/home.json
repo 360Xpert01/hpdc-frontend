@@ -1,0 +1,136 @@
+{
+  "hero": {
+    "badge": "Sustainability Accreditation",
+    "title1": "Compliance Certificate for",
+    "title2": "Environmental, Social &",
+    "title3": "Governance Standards",
+    "desc": "A specialized certificate to assess organizations committed to sustainability, responsibility and corporate governance — issued by HPDC, a PIF-owned company.",
+    "cta": {
+      "apply": "Apply Now",
+      "verify": "Verify Certificate"
+    },
+    "badgeTrusted": "Trusted Certificate",
+    "badgePlatform": "Official Verification Platform"
+  },
+  "trust": {
+    "pillars": {
+      "num": "3",
+      "label": "Core Pillars",
+      "sub": "Environment · Social · Governance"
+    },
+    "stages": {
+      "num": "3",
+      "label": "Certification Stages",
+      "sub": "Submission · Review · Issuance"
+    },
+    "pif": {
+      "label": "Public Investment Fund",
+      "sub": "Principal shareholder"
+    },
+    "vision": {
+      "label": "Saudi Vision",
+      "sub": "Aligned with sustainability goals"
+    }
+  },
+  "about": {
+    "tag": "About the Certificate",
+    "title": "A Comprehensive Framework for Sustainable Performance",
+    "p1": "HPDC's ESG certificate is a specialized framework focused on assessing and accrediting organizations according to best practices in environmental sustainability, social responsibility, and governance.",
+    "p2": "The certificate aims to help organizations develop their internal sustainability systems, raise transparency levels, and demonstrate their commitment to the environment, society, and stakeholders. It also enables organizations holding Halal accreditation from the Halal Center to obtain the Global Halal Mark through the application of sustainability standards.",
+    "floatTitle": "Compliance Accreditation",
+    "floatSub": "Accredited by HPDC"
+  },
+  "tags": {
+    "env": "Environmental Sustainability",
+    "gov": "Good Governance",
+    "social": "Social Responsibility",
+    "halal": "Halal Tayyib"
+  },
+  "pillars": {
+    "tag": "Assessment Scope",
+    "title": "Three Core Pillars of the Certificate",
+    "e": {
+      "title": "Environment",
+      "sub": "Environmental",
+      "i1": "Reducing the carbon footprint",
+      "i2": "Water and waste management",
+      "i3": "Energy efficiency and climate action"
+    },
+    "s": {
+      "title": "Social Responsibility",
+      "sub": "Social",
+      "i1": "Workers' rights and fair practices",
+      "i2": "Health and safety standards",
+      "i3": "Diversity, equity and inclusion"
+    },
+    "g": {
+      "title": "Corporate Governance",
+      "sub": "Governance",
+      "i1": "Ethics and transparency",
+      "i2": "Board accountability and oversight",
+      "i3": "Risk management and compliance"
+    }
+  },
+  "why": {
+    "tag": "Value & Benefits",
+    "title": "Why Should Your Organization Get an ESG Certificate?",
+    "i1": "Demonstrate institutional commitment to sustainability and governance",
+    "i2": "Enhance reputation and image among partners and clients",
+    "i3": "Support expansion and strategic partnership opportunities",
+    "i4": "Increase readiness for market and investor requirements",
+    "i5": "Contribute to building long-term positive impact"
+  },
+  "who": {
+    "tag": "Target Sectors",
+    "title": "Who Benefits from the Certificate?",
+    "c1": {
+      "title": "Companies & Organizations",
+      "desc": "Across all sizes and sectors: food, cosmetics, and pharmaceuticals"
+    },
+    "c2": {
+      "title": "Factories & Facilities",
+      "desc": "Aiming to improve performance and operational efficiency through ESG standards"
+    },
+    "c3": {
+      "title": "Exporting & Expanding Companies",
+      "desc": "Seeking to export and expand into global markets"
+    },
+    "c4": {
+      "title": "Investment-Driven Companies",
+      "desc": "Looking to strengthen their investments and expand their portfolios"
+    }
+  },
+  "steps": {
+    "tag": "Certification Path",
+    "title": "Steps to Obtain the Certificate",
+    "s1": {
+      "title": "Submit Application",
+      "desc": "Create an organization account and fill in the application form with the required data."
+    },
+    "s2": {
+      "title": "Assessment & Audit",
+      "desc": "The HPDC team reviews the application, verifies that assessment requirements are met, and then conducts a comprehensive assessment according to the approved standards."
+    },
+    "s3": {
+      "title": "Grant Official Certificate",
+      "desc": "Issue the final result, grant the certificate upon meeting the requirements, and register it on the digital verification platform for qualifying organizations."
+    }
+  },
+  "verify": {
+    "tag": "Digital Verification",
+    "title": "Verify Certificate Authenticity",
+    "desc": "Enter the certificate number or scan the QR code to instantly verify its authenticity and status",
+    "placeholder": "Certificate number (e.g. HPDC-ESG-2024-001)",
+    "btn": "Verify"
+  },
+  "cta": {
+    "title": "Start Your Organization's Journey Towards Sustainability and Effective Governance",
+    "desc": "Apply now to obtain the ESG certificate and strengthen your organization's standing with credibility and responsibility — within the framework of Saudi Vision 2030.",
+    "apply": "Apply Now",
+    "verify": "Verify Certificate"
+  },
+  "certified": {
+    "homeTeaser": "ESG Certified Organizations",
+    "viewAll": "View Full Registry"
+  }
+}

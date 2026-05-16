@@ -1,0 +1,89 @@
+{
+  "title": "Admin Console",
+  "tabs": {
+    "certificates": "Certificates",
+    "users": "Users",
+    "applications": "Applications"
+  },
+  "certificates": {
+    "title": "Certificate Management",
+    "stats": {
+      "total": "Total Certificates",
+      "valid": "Valid",
+      "expired": "Expired",
+      "suspended": "Suspended"
+    },
+    "search": "Search certificates...",
+    "newCert": "New Certificate",
+    "dialog": {
+      "title": "Issue New Certificate",
+      "certId": "Certificate ID",
+      "generate": "Generate",
+      "companyName": "Company Name",
+      "siteName": "Site Name",
+      "location": "Location",
+      "issueDate": "Issue Date",
+      "expiryDate": "Expiry Date",
+      "certBody": "Certification Body",
+      "scope": "Scope of Certification",
+      "verificationMsg": "Verification Message",
+      "companyUserId": "Company (User ID)",
+      "submit": "Issue Certificate",
+      "cancel": "Cancel"
+    },
+    "table": {
+      "certId": "Certificate ID",
+      "company": "Company",
+      "site": "Site",
+      "status": "Status",
+      "issued": "Issued",
+      "expiry": "Expiry",
+      "actions": "Actions"
+    },
+    "statusUpdate": "Update Status",
+    "noResults": "No certificates found"
+  },
+  "users": {
+    "title": "User Management",
+    "search": "Search users...",
+    "table": {
+      "email": "Email",
+      "company": "Company",
+      "role": "Role",
+      "accountType": "Account Type",
+      "joined": "Joined",
+      "actions": "Actions"
+    },
+    "promoteAdmin": "Make Admin",
+    "revokeAdmin": "Revoke Admin",
+    "noResults": "No users found"
+  },
+  "applications": {
+    "title": "Application Management",
+    "search": "Search applications...",
+    "filterStage": "Filter by stage",
+    "allStages": "All Stages",
+    "table": {
+      "appNumber": "Application No.",
+      "company": "Company",
+      "contact": "Contact",
+      "stage": "Stage",
+      "submitted": "Submitted",
+      "actions": "Actions"
+    },
+    "advanceStage": "Advance Stage",
+    "stageNotes": "Stage Notes",
+    "stageNotesPlaceholder": "Add notes for this stage transition...",
+    "updateStage": "Update Stage",
+    "noResults": "No applications found",
+    "stages": {
+      "submitted": "Submitted",
+      "under_review": "Under Review",
+      "assessment_scheduled": "Assessment Scheduled",
+      "assessment_done": "Assessment Complete",
+      "approved": "Approved",
+      "certificate_issued": "Certificate Issued",
+      "rejected": "Rejected"
+    }
+  }
+}

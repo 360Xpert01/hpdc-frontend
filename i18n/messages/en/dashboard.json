@@ -1,0 +1,51 @@
+{
+  "title": "Dashboard",
+  "welcome": "Welcome",
+  "company": {
+    "title": "Company Dashboard",
+    "profileIncomplete": "Complete your company profile to unlock all features",
+    "completeProfile": "Complete Profile",
+    "stats": {
+      "totalApplications": "Total Applications",
+      "activeApplications": "Active Applications",
+      "totalCerts": "Total Certificates",
+      "validCerts": "Valid Certificates"
+    },
+    "latestApplication": "Latest Application",
+    "noCerts": "No certificates yet",
+    "noCertsDesc": "Submit an application to start the certification process.",
+    "noApplications": "No applications yet",
+    "noApplicationsDesc": "Apply for ESG certification to get started.",
+    "applyBtn": "Apply for Certification",
+    "completeProfileFirst": "Complete Profile First",
+    "myCerts": "My Certificates",
+    "myApplications": "My Applications"
+  },
+  "individual": {
+    "title": "Individual Dashboard",
+    "browseCertified": "Browse Certified Companies",
+    "browseCertifiedDesc": "Explore organizations that hold HPDC ESG certification.",
+    "browseBtn": "View Registry",
+    "savedCerts": "Your Saved Certificates",
+    "savedCertsEmpty": "No saved certificates yet",
+    "savedCertsComingSoon": "Saving certificates is coming soon."
+  },
+  "stage": {
+    "submitted": "Submitted",
+    "under_review": "Under Review",
+    "assessment_scheduled": "Assessment Scheduled",
+    "assessment_done": "Assessment Complete",
+    "approved": "Approved",
+    "certificate_issued": "Certificate Issued",
+    "rejected": "Rejected"
+  },
+  "stageTracker": {
+    "title": "Application Status",
+    "latestUpdate": "Latest update",
+    "stageNotesLabel": "Note from HPDC"
+  },
+  "accountType": {
+    "company": "Company",
+    "individual": "Individual"
+  }
+}

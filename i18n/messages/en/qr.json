@@ -1,0 +1,15 @@
+{
+  "loading": "Loading certificate...",
+  "notFound": "Certificate not found",
+  "notFoundDesc": "The requested certificate could not be found.",
+  "valid": "Valid",
+  "expired": "Expired",
+  "suspended": "Suspended",
+  "company": "Company",
+  "site": "Site",
+  "issued": "Issued",
+  "expiry": "Expires",
+  "viewFull": "View Full Certificate",
+  "poweredBy": "Verified by HPDC",
+  "scanHint": "Scan to verify this certificate"
+}

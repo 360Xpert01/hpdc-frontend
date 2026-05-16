@@ -1,0 +1,16 @@
+{
+  "home": "Home",
+  "verify": "Verify Certificate",
+  "about": "About the Certificate",
+  "registry": "Registry",
+  "admin": "Admin",
+  "dashboard": "Dashboard",
+  "mycerts": "My Certificates",
+  "signin": "Sign In",
+  "signup": "Sign Up",
+  "signout": "Sign Out",
+  "topbar": {
+    "company": "Halal Products Development Company",
+    "platform": "Official ESG Certification Platform"
+  }
+}

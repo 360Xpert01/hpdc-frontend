@@ -1,0 +1,52 @@
+{
+  "title": "تقديم طلب اعتماد ESG",
+  "subtitle": "أكمل نموذج الطلب لبدء مسار الحصول على شهادة HPDC ESG.",
+  "profileIncomplete": "يرجى إكمال ملف شركتك قبل التقديم.",
+  "goToProfile": "إكمال الملف",
+  "sections": {
+    "site": {
+      "title": "معلومات الموقع والمنشأة",
+      "siteName": "اسم الموقع / المنشأة",
+      "siteLocation": "موقع المنشأة",
+      "siteCount": "عدد المواقع"
+    },
+    "scope": {
+      "title": "نطاق الاعتماد",
+      "scopeStatement": "نطاق الاعتماد",
+      "scopePlaceholder": "صف الأنشطة أو المنتجات أو الخدمات التي ستشملها الشهادة.",
+      "hasPrevCert": "هل حصلت المنشأة على شهادة ESG سابقاً؟",
+      "prevCertDetails": "تفاصيل الاعتماد السابق"
+    },
+    "practices": {
+      "title": "الممارسات الحالية في مجال ESG",
+      "description": "صف ممارسات ومبادرات ESG الحالية في منشأتك.",
+      "placeholder": "فصّل ممارساتك البيئية والاجتماعية والحوكمية الحالية..."
+    },
+    "goals": {
+      "title": "أهداف ESG",
+      "description": "اختر جميع أهداف ESG التي تلتزم منشأتك بتحقيقها.",
+      "options": {
+        "carbonReduction": "تخفيض البصمة الكربونية",
+        "wasteManagement": "إدارة النفايات والمياه",
+        "energyEfficiency": "كفاءة الطاقة",
+        "workersRights": "حقوق العمال والممارسات العادلة",
+        "healthSafety": "الصحة والسلامة",
+        "diversityInclusion": "التنوع والشمول",
+        "communityEngagement": "المشاركة المجتمعية",
+        "supplyChainEthics": "أخلاقيات سلسلة التوريد",
+        "transparency": "الشفافية والحوكمة"
+      }
+    },
+    "timing": {
+      "title": "التوقيت المفضّل للتقييم",
+      "preferredMonth": "الشهر المفضّل",
+      "notes": "ملاحظات إضافية",
+      "notesPlaceholder": "أي معلومات إضافية تتعلق بجدولة التقييم أو سير العملية."
+    }
+  },
+  "submit": "تقديم الطلب",
+  "submitting": "جاري التقديم...",
+  "success": "تم تقديم طلبك بنجاح.",
+  "successDesc": "سيقوم فريقنا بمراجعة طلبك والتواصل معك قريباً.",
+  "backToDashboard": "العودة إلى لوحة التحكم"
+}

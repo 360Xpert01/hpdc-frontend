@@ -1,0 +1,51 @@
+{
+  "title": "لوحة التحكم",
+  "welcome": "مرحباً",
+  "company": {
+    "title": "لوحة تحكم الشركة",
+    "profileIncomplete": "أكمل ملف شركتك للوصول إلى جميع الميزات",
+    "completeProfile": "إكمال الملف",
+    "stats": {
+      "totalApplications": "إجمالي الطلبات",
+      "activeApplications": "الطلبات النشطة",
+      "totalCerts": "إجمالي الشهادات",
+      "validCerts": "الشهادات السارية"
+    },
+    "latestApplication": "آخر طلب",
+    "noCerts": "لا توجد شهادات بعد",
+    "noCertsDesc": "قدّم طلباً لبدء مسار الحصول على الشهادة.",
+    "noApplications": "لا توجد طلبات بعد",
+    "noApplicationsDesc": "تقدّم للحصول على شهادة ESG لبدء الرحلة.",
+    "applyBtn": "تقديم طلب اعتماد",
+    "completeProfileFirst": "أكمل ملفك أولاً",
+    "myCerts": "شهاداتي",
+    "myApplications": "طلباتي"
+  },
+  "individual": {
+    "title": "لوحة التحكم الفردية",
+    "browseCertified": "تصفح الشركات المعتمدة",
+    "browseCertifiedDesc": "استكشف المنشآت الحاصلة على شهادة HPDC ESG.",
+    "browseBtn": "عرض السجل",
+    "savedCerts": "شهاداتك المحفوظة",
+    "savedCertsEmpty": "لا توجد شهادات محفوظة بعد",
+    "savedCertsComingSoon": "ميزة حفظ الشهادات قادمة قريباً."
+  },
+  "stage": {
+    "submitted": "مُقدَّم",
+    "under_review": "قيد المراجعة",
+    "assessment_scheduled": "مُجدوَل للتقييم",
+    "assessment_done": "اكتمل التقييم",
+    "approved": "مُعتمَد",
+    "certificate_issued": "صدرت الشهادة",
+    "rejected": "مرفوض"
+  },
+  "stageTracker": {
+    "title": "حالة الطلب",
+    "latestUpdate": "آخر تحديث",
+    "stageNotesLabel": "ملاحظة من HPDC"
+  },
+  "accountType": {
+    "company": "شركة",
+    "individual": "فرد"
+  }
+}

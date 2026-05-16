@@ -1,0 +1,52 @@
+{
+  "title": "Apply for ESG Certification",
+  "subtitle": "Complete the application form to begin the HPDC ESG certification process.",
+  "profileIncomplete": "Please complete your company profile before applying.",
+  "goToProfile": "Complete Profile",
+  "sections": {
+    "site": {
+      "title": "Site & Facility Information",
+      "siteName": "Site / Facility Name",
+      "siteLocation": "Site Location",
+      "siteCount": "Number of Sites"
+    },
+    "scope": {
+      "title": "Certification Scope",
+      "scopeStatement": "Scope of Certification",
+      "scopePlaceholder": "Describe the activities, products, or services to be covered by the certification.",
+      "hasPrevCert": "Has the organization previously held ESG certification?",
+      "prevCertDetails": "Previous Certification Details"
+    },
+    "practices": {
+      "title": "Current ESG Practices",
+      "description": "Describe your organization's existing ESG practices and initiatives.",
+      "placeholder": "Detail your current environmental, social, and governance practices..."
+    },
+    "goals": {
+      "title": "ESG Goals",
+      "description": "Select all ESG goals your organization is committed to achieving.",
+      "options": {
+        "carbonReduction": "Carbon footprint reduction",
+        "wasteManagement": "Waste and water management",
+        "energyEfficiency": "Energy efficiency",
+        "workersRights": "Workers' rights and fair practices",
+        "healthSafety": "Health and safety",
+        "diversityInclusion": "Diversity and inclusion",
+        "communityEngagement": "Community engagement",
+        "supplyChainEthics": "Supply chain ethics",
+        "transparency": "Transparency and governance"
+      }
+    },
+    "timing": {
+      "title": "Preferred Assessment Timing",
+      "preferredMonth": "Preferred Month",
+      "notes": "Additional Notes",
+      "notesPlaceholder": "Any additional information relevant to scheduling or the assessment process."
+    }
+  },
+  "submit": "Submit Application",
+  "submitting": "Submitting...",
+  "success": "Your application has been submitted successfully.",
+  "successDesc": "Our team will review your application and be in touch shortly.",
+  "backToDashboard": "Back to Dashboard"
+}
